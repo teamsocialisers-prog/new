@@ -1,0 +1,6 @@
+{
+  "name": "Team Socialisers",
+  "description": "Premium, futuristic business website for Team Socialisers - a creative web development team building the future of the web.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
